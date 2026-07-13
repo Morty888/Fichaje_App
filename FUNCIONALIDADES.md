@@ -1,6 +1,13 @@
-# Fichaje App
+# App de Fichajes. —
 
-App móvil (Android / iOS) de fichaje laboral con validación por geolocalización, construida en **Flutter** con **Firebase** (Authentication + Firestore + Storage) como único backend.
+App móvil multiplataforma (Android / iOS) de fichaje laboral con validación por geolocalización, construida en **Flutter** con **Firebase** (Authentication + Firestore + Storage) como único backend.
+
+- Fichajes en tiempo real, personalizada para el cliente.
+- Con Página Web de enlace-descarga de la APP, con seguridad y LOGIN.
+- Colores coorporativos de la empresa, saludo personalizado por nombre de usuario.
+- Menú con las funciones: Historial de fichajes, Mensajes y Archivos.
+- Panel de administración con las funciones: Admin de Fichajes y Admin de Usuarios.
+- Sitema de fichaje legal. Cumpliendo con la normativa (Art 34.9) del Estatuto de los trabajadores y la Inspección de trabajo.
 
 Vídeo de demostración: https://www.youtube.com/watch?v=EVT25DAYsqg&t=1s
 
