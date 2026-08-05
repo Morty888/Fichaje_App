@@ -10,8 +10,8 @@ App móvil multiplataforma (Android / iOS) de fichaje laboral con validación po
 - Sitema de fichaje legal. Cumpliendo con la normativa (Art 34.9) del Estatuto de los trabajadores y la Inspección de trabajo.
 
 Vídeos de demostración: 
--https://www.youtube.com/watch?v=EVT25DAYsqg&t=1s
--https://youtu.be/IXYKKnnJwiU
+- https://www.youtube.com/watch?v=EVT25DAYsqg&t=1s
+- https://youtu.be/IXYKKnnJwiU
 
 Actualmente en uso por dos empresas: **Mecánicas Trébol S.L.** y **Grupo Albán**.
 
